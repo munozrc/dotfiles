@@ -19,7 +19,8 @@
         { "PackageIdentifier": "Figma.FigmaAgent" },
         { "PackageIdentifier": "Warp.Warp" },
         { "PackageIdentifier": "SlackTechnologies.Slack" },
-        { "PackageIdentifier": "AuthorSoftware.NVMWindows" }
+        { "PackageIdentifier": "AuthorSoftware.NVMWindows" },
+        { "PackageIdentifier": "ZedIndustries.Zed" }
       ],
       "SourceDetails": {
         "Argument": "https://cdn.winget.microsoft.com/cache",
